@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarship & Scheme Eligibility Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">🎓 ScholarConnect</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#checker">Check Eligibility</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Find Scholarships That Match Your Future</h1>
+        <p>
+            Discover scholarships and government education
+            schemes based on your eligibility.
+        </p>
+        <a href="#checker" class="hero-btn">
+            Check Eligibility
+        </a>
+    </div>
+</section>
+
+<section class="checker-section" id="checker">
+
+    <div class="container">
+
+        <h2>Scholarship Eligibility Checker</h2>
+        <p class="subtitle">
+            Enter your details to find matching opportunities.
+        </p>
+
+        <form id="eligibilityForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Student Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>State</label>
+                    <select id="state" required>
+                        <option value="">Select State</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Maharashtra">Maharashtra</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="All">Other State</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Education Level</label>
+                    <select id="education" required>
+                        <option value="">Select Education</option>
+                        <option value="School">School</option>
+                        <option value="PUC">PUC / Intermediate</option>
+                        <option value="UG">Undergraduate</option>
+                        <option value="PG">Postgraduate</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Course</label>
+                    <select id="course" required>
+                        <option value="">Select Course</option>
+                        <option value="Science">Science</option>
+                        <option value="Commerce">Commerce</option>
+                        <option value="Arts">Arts</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Medical">Medical</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Annual Family Income (₹)</label>
+                    <input type="number" id="income"
+                        min="0" placeholder="Example: 200000" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Previous Academic Percentage (%)</label>
+                    <input type="number" id="percentage"
+                        min="0" max="100" step="0.01"
+                        placeholder="Example: 85" required>
+                </div>
+
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Check My Eligibility
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<section class="results-section" id="resultsSection">
+
+    <div class="container">
+
+        <h2>Eligibility Results</h2>
+
+        <div id="studentSummary"></div>
+
+        <div id="results" class="results-grid"></div>
+
+    </div>
+
+</section>
+
+<section class="about-section" id="about">
+    <h2>About ScholarConnect</h2>
+    <p>
+        ScholarConnect helps students discover educational
+        financial assistance opportunities through an
+        easy-to-use eligibility checking platform.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 ScholarConnect | Student Scholarship Portal</p>
+    <p>Demo project. Always verify eligibility with official scheme authorities.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
